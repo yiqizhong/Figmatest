@@ -1,0 +1,80 @@
+.screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-40) var(--space-24);
+  background: var(--color-bg-default);
+}
+
+/* Title block */
+.title-block {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.title-block h4 {
+  font-size: var(--text-h4-size);
+  font-weight: var(--text-h4-weight);
+  line-height: var(--text-h4-lh);
+  color: var(--color-text-primary);
+}
+
+.title-block p {
+  font-size: var(--text-body3-size);
+  font-weight: var(--text-body3-weight);
+  line-height: var(--text-body3-lh);
+  color: var(--color-text-secondary);
+}
+
+.title-block--center {
+  align-items: center;
+  text-align: center;
+}
+
+/* Email highlight */
+.email-highlight {
+  font-size: var(--text-body3-size);
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+/* Helper text */
+.helper-text {
+  font-size: var(--text-body3-size);
+  font-weight: var(--text-body3-weight);
+  line-height: var(--text-body3-lh);
+  color: var(--color-text-secondary);
+}
+
+.helper-text.center { text-align: center; }
+
+/* Divider row */
+.row { width: 100%; display: flex; }
+.row--end { justify-content: flex-end; }
+
+/* Countdown */
+.countdown-box {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  padding: var(--space-12) var(--space-16);
+  background: var(--color-info-bg);
+  border-radius: var(--radius-sm);
+}
+
+.countdown-label {
+  font-size: var(--text-body3-size);
+  color: var(--color-text-secondary);
+}
+
+.countdown-timer {
+  font-size: var(--text-h5-size);
+  font-weight: 500;
+  color: var(--color-brand-blue);
+  font-variant-numeric: tabular-nums;
+}

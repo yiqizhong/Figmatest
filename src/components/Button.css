@@ -1,0 +1,37 @@
+.dds2-btn {
+  width: 100%;
+  padding: var(--space-12) var(--space-24);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family);
+  font-size: var(--text-btn1-size);
+  font-weight: var(--text-btn1-weight);
+  line-height: var(--text-btn1-lh);
+  cursor: pointer;
+  transition: background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dds2-btn--primary {
+  background: var(--color-brand-blue);
+  color: var(--color-text-inverse);
+}
+.dds2-btn--primary:hover  { background: var(--color-brand-blue-hover); }
+.dds2-btn--primary:active { background: var(--color-brand-blue-active); }
+
+.dds2-btn--secondary {
+  background: transparent;
+  color: var(--color-brand-blue);
+  border: 1px solid var(--color-brand-blue);
+}
+.dds2-btn--secondary:hover  { background: var(--color-info-bg); }
+
+.dds2-btn--tertiary {
+  background: transparent;
+  color: var(--color-brand-blue);
+}
+.dds2-btn--tertiary:hover { text-decoration: underline; }
+
+.dds2-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

@@ -1,0 +1,117 @@
+/* ============================================================
+   DDS2 Design Tokens — Foundations & Icons
+   Source: figma.com/design/fM2zuhp00OtwldRi1qT5oE
+   ============================================================ */
+
+:root {
+  /* ── Font family ── */
+  --font-family: 'Inter', sans-serif;
+
+  /* ── Typography scale (default / M–XL) ──────────────────── */
+  /* Display */
+  --text-display1-size: 56px; --text-display1-weight: 300; --text-display1-lh: 64px;
+  --text-display2-size: 48px; --text-display2-weight: 300; --text-display2-lh: 56px;
+  --text-display3-size: 40px; --text-display3-weight: 300; --text-display3-lh: 48px;
+
+  /* Headers */
+  --text-h1-size: 48px; --text-h1-weight: 300; --text-h1-lh: 56px;
+  --text-h2-size: 40px; --text-h2-weight: 300; --text-h2-lh: 48px;
+  --text-h3-size: 32px; --text-h3-weight: 300; --text-h3-lh: 40px;
+  --text-h4-size: 24px; --text-h4-weight: 400; --text-h4-lh: 32px;
+  --text-h5-size: 20px; --text-h5-weight: 400; --text-h5-lh: 28px;
+  --text-h6-size: 16px; --text-h6-weight: 500; --text-h6-lh: 24px;
+
+  /* Subtitle */
+  --text-subtitle1-size: 24px; --text-subtitle1-weight: 400; --text-subtitle1-lh: 36px;
+  --text-subtitle2-size: 16px; --text-subtitle2-weight: 500; --text-subtitle2-lh: 24px;
+
+  /* Body */
+  --text-body1-size: 24px; --text-body1-weight: 300; --text-body1-lh: 36px;
+  --text-body2-size: 16px; --text-body2-weight: 400; --text-body2-lh: 24px;
+  --text-body3-size: 14px; --text-body3-weight: 400; --text-body3-lh: 20px;
+
+  /* Button */
+  --text-btn1-size: 16px; --text-btn1-weight: 500; --text-btn1-lh: 24px;
+  --text-btn2-size: 14px; --text-btn2-weight: 500; --text-btn2-lh: 24px;
+
+  /* Caption */
+  --text-caption-size: 12px; --text-caption-weight: 400; --text-caption-lh: 20px;
+
+  /* ── Semantic colours ──────────────────────────────────────── */
+  --color-brand-blue:          #0063CC;
+  --color-brand-blue-hover:    #0052A8;
+  --color-brand-blue-active:   #003F80;
+
+  --color-text-primary:        #171717;
+  --color-text-secondary:      #525252;
+  --color-text-disabled:       #A8A8A8;
+  --color-text-link:           #0063CC;
+  --color-text-inverse:        #FFFFFF;
+
+  --color-bg-default:          #F5F5F5;
+  --color-bg-card:             #FFFFFF;
+  --color-bg-input:            #FFFFFF;
+  --color-bg-input-hover:      #F5F5F5;
+
+  --color-border-default:      #C6C6C6;
+  --color-border-focus:        #0063CC;
+  --color-border-error:        #DA1E28;
+
+  /* Semantic status */
+  --color-error:               #DA1E28;
+  --color-error-bg:            #FFF1F1;
+  --color-warning:             #F1C21B;
+  --color-warning-bg:          #FDF6DD;
+  --color-success:             #24A148;
+  --color-success-bg:          #DEFBE6;
+  --color-info:                #0063CC;
+  --color-info-bg:             #EDF5FF;
+
+  /* Icon badge backgrounds */
+  --color-icon-badge-blue:     rgba(0, 99, 204, 0.10);
+  --color-icon-badge-green:    rgba(36, 161, 72, 0.10);
+  --color-icon-badge-amber:    rgba(241, 194, 27, 0.15);
+  --color-icon-badge-red:      rgba(218, 30, 40, 0.10);
+
+  /* ── Spacing scale ─────────────────────────────────────────── */
+  --space-2:   2px;
+  --space-4:   4px;
+  --space-8:   8px;
+  --space-12:  12px;
+  --space-16:  16px;
+  --space-20:  20px;
+  --space-24:  24px;
+  --space-32:  32px;
+  --space-40:  40px;
+  --space-48:  48px;
+  --space-64:  64px;
+
+  /* ── Border radius ─────────────────────────────────────────── */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-pill: 40px;
+  --radius-full: 9999px;
+
+  /* ── Shadows (elevation) ───────────────────────────────────── */
+  --shadow-card: 0 2px 6px rgba(0,0,0,0.12), 0 0 1px rgba(0,0,0,0.08);
+  --shadow-card-hover: 0 4px 12px rgba(0,0,0,0.15), 0 0 1px rgba(0,0,0,0.08);
+
+  /* ── Card ──────────────────────────────────────────────────── */
+  --card-width:   460px;
+  --card-padding: var(--space-40);
+  --card-gap:     var(--space-16);
+}
+
+/* ── Global reset & base ──────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--text-body2-size);
+  font-weight: var(--text-body2-weight);
+  line-height: var(--text-body2-lh);
+  color: var(--color-text-primary);
+  background: var(--color-bg-default);
+  -webkit-font-smoothing: antialiased;
+}

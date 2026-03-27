@@ -1,0 +1,40 @@
+.dds2-msg {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-8);
+  padding: var(--space-12) var(--space-16);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-body3-size);
+  font-weight: var(--text-body3-weight);
+  line-height: var(--text-body3-lh);
+}
+
+.dds2-msg--error   { background: var(--color-error-bg);   color: var(--color-error);   }
+.dds2-msg--warning { background: var(--color-warning-bg); color: #7A5300; }
+.dds2-msg--success { background: var(--color-success-bg); color: #145A32; }
+.dds2-msg--info    { background: var(--color-info-bg);    color: var(--color-brand-blue); }
+
+.dds2-msg__icon {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+}
+.dds2-msg__icon svg { width: 16px; height: 16px; }
+
+.dds2-msg__text { flex: 1; }
+
+.dds2-msg__close {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  padding: 0;
+  width: 16px;
+  height: 16px;
+  opacity: 0.7;
+}
+.dds2-msg__close:hover { opacity: 1; }
+.dds2-msg__close svg { width: 16px; height: 16px; }

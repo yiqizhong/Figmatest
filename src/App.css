@@ -1,0 +1,71 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ── Sidebar nav ────────────────────────────────────────────── */
+.nav {
+  width: 220px;
+  flex-shrink: 0;
+  background: #1C1C1C;
+  padding: var(--space-24) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  overflow-y: auto;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.nav__logo {
+  font-size: var(--text-h6-size);
+  font-weight: var(--text-h6-weight);
+  color: #FFFFFF;
+  padding: 0 var(--space-16) var(--space-16);
+  border-bottom: 1px solid #383838;
+  margin-bottom: var(--space-8);
+}
+
+.nav__group {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav__group-label {
+  font-size: var(--text-caption-size);
+  font-weight: 500;
+  color: #8D8D8D;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: var(--space-12) var(--space-16) var(--space-4);
+}
+
+.nav__item {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: var(--space-8) var(--space-16);
+  font-family: var(--font-family);
+  font-size: var(--text-body3-size);
+  font-weight: var(--text-body3-weight);
+  color: #C6C6C6;
+  cursor: pointer;
+  border-radius: 0;
+  transition: background 0.1s ease, color 0.1s ease;
+}
+
+.nav__item:hover { background: #2D2D2D; color: #FFFFFF; }
+
+.nav__item--active {
+  background: var(--color-brand-blue);
+  color: #FFFFFF;
+  font-weight: 500;
+}
+.nav__item--active:hover { background: var(--color-brand-blue-hover); }
+
+/* ── Main content ───────────────────────────────────────────── */
+.main {
+  flex: 1;
+  overflow-y: auto;
+}

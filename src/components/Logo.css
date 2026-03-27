@@ -1,0 +1,16 @@
+.dds2-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background: var(--color-brand-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dds2-logo span {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text-inverse);
+  line-height: 1;
+}
